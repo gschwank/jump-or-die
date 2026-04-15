@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #111;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    display: block;
+    background: linear-gradient(to top, #222, #333);
+}
+
+#ui {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    color: white;
+    z-index: 5;
+    font-size: 18px;
+}
+
+/* Intro Overlay */
+#introOverlay{
+    position: fixed;
+    inset: 0;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+    z-index: 10;
+    opacity: 1;
+    transition: opacity 1s ease;
+}
+
+#introOverlay.hide{
+    opacity: 0;
+    pointer-events: none;
+}
